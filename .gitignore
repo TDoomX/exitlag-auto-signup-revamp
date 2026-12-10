@@ -19,6 +19,11 @@ venv/
 .env/
 env/
 
+# Executável — vai pro GitHub Release, não pro repo
+mainrev.exe
+mainrev_new.exe
+mainrev_old.exe
+
 # Misc
 .playwright_installed
 *.log
